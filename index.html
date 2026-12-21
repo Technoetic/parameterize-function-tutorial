@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="webapp-build" content="__BUILD__">
+  <meta name="theme-color" content="#f9f8f3">
+  <meta name="description" content="샷 수만 다른 세 함수를 한 함수로 바꿔 보세요. 자바스크립트 예시와 전후 비교, 연습 문제로 배우는 마틴 파울러의 함수 매개변수화입니다.">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; frame-src 'none'; form-action 'none'; connect-src 'self'; img-src 'self'; font-src 'self'">
+  <meta property="og:title" content="함수 매개변수화 · 리팩토링 카페">
+  <meta property="og:description" content="샷 수만 다른 에스프레소 함수 세 개를 한 개로 바꾸는 5단계 실습">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://technoetic.github.io/parameterize-function-tutorial/static/espresso.__ART__.png">
+  <meta property="og:image:width" content="1536">
+  <meta property="og:image:height" content="1024">
+  <title>함수 매개변수화 · 리팩토링 카페</title>
+  <link rel="icon" href="./static/cup.__CUP__.svg" type="image/svg+xml">
+  <link rel="preload" as="font" type="font/woff2" href="./static/cafe.__FONT__.woff2" crossorigin>
+  <link rel="stylesheet" href="./builds/__BUILD__/site.css">
+  <script type="module" src="./builds/__BUILD__/main.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#main">본문으로 건너뛰기</a>
+  <header class="site-bar">
+    <div class="site-inner wrap">
+      <a class="brand" href="./" data-route>
+        <img src="./static/cup.__CUP__.svg" alt="" width="38" height="37">
+        리팩토링 카페
+      </a>
+      <nav class="nav" aria-label="학습 메뉴">
+        <a href="./" data-route data-key="lesson" aria-current="page"><span data-icon="book"></span>튜토리얼</a>
+        <a href="?page=practice" data-route data-key="practice"><span data-icon="pen"></span>연습 문제</a>
+        <a href="?page=summary" data-route data-key="summary"><span data-icon="note"></span>핵심 정리</a>
+      </nav>
+      <div class="tools">
+        <button type="button" class="icon-button" id="theme" aria-label="어두운 테마로 전환" title="어두운 테마로 전환"><span data-icon="moon"></span></button>
+        <span class="separator"></span>
+        <a class="icon-button" href="https://github.com/Technoetic/parameterize-function-tutorial" target="_blank" rel="noopener noreferrer" aria-label="GitHub에서 소스 보기 (새 탭)" title="GitHub에서 소스 보기"><span data-icon="github"></span></a>
+      </div>
+    </div>
+  </header>
+  <div id="notices" class="wrap" aria-live="polite">
+    <div hidden id="connect"></div>
+    <div hidden id="storage"></div>
+  </div>
+  <main id="main" tabindex="-1" class="wrap">
+    <article class="fallback">
+      <h1>함수 매개변수화</h1>
+      <p>이 카페의 에스프레소 한 샷은 30 mL입니다. 1샷, 2샷, 3샷을 계산하는 함수에서 샷 수만 꺼내면 <code>espresso(shots)</code> 하나로 세 주문을 처리할 수 있습니다.</p>
+      <pre>function espresso(shots) {
+  return 30 * shots;
+}
+
+espresso(1); // 30 mL
+espresso(2); // 60 mL
+espresso(3); // 90 mL</pre>
+      <p>세 주문의 결과가 이전과 같은지 확인한 후에 기존 함수를 지웁니다. 대화형 실습에는 자바스크립트가 필요합니다.</p>
+      <a href="https://refactoring.com/catalog/parameterizeFunction.html">Martin Fowler · Parameterize Function</a>
+    </article>
+  </main>
+  <footer class="wrap foot">
+    <span>© Technoetic</span>
+    <a href="https://refactoring.com/catalog/parameterizeFunction.html" target="_blank" rel="noopener noreferrer">Martin Fowler · Refactoring <span data-icon="external"></span></a>
+  </footer>
+  <div class="toast" id="toast" role="status"></div>
+  <dialog id="copy-dialog" aria-labelledby="copy-title">
+    <h2 id="copy-title">코드 직접 복사</h2>
+    <p>선택된 코드를 복사해 주세요.</p>
+    <textarea readonly aria-label="복사할 코드" spellcheck="false"></textarea>
+    <button type="button" class="primary" id="close-dialog">닫기</button>
+  </dialog>
+</body>
+</html>

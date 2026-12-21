@@ -1,0 +1,56 @@
+.code-panel {
+  background: var(--code); color: #e9f2ef;
+  border: 1px solid var(--code-border); border-radius: 14px; overflow: hidden;
+  position: relative; width: 100%; margin-top: 21px;
+  word-break: normal;
+}
+.code-header {
+  display: flex; align-items: center; justify-content: space-between;
+  height: 43px; border-bottom: 1px solid var(--code-border);
+  padding: 0 8px 0 18px; color: #d6ded9;
+}
+.file {
+  display: flex; align-items: center; gap: 9px; font: 480 .84rem/1.1 var(--mono);
+  letter-spacing: -.01em;
+}
+.file b {
+  width: 17px; height: 17px; border-radius: 3px; padding: 0 2px 1px 0;
+  display: inline-grid; justify-items: end; align-items: end; font: 760 10px/1 var(--sans);
+  background: #f7d96a; color: #282e22;
+}
+.copy { color: #c8d3cd; width: 37px; height: 35px; }
+.copy:hover { color: white; background: #ffffff14; }
+.code-panel pre {
+  margin: 0; padding: 13px 0; display: block; overflow-x: auto; scrollbar-width: thin;
+  font: 460 .96rem/1.44 var(--mono); letter-spacing: -.024em; tab-size: 2;
+}
+.code-panel pre:focus-visible, .code-panel .copy:focus-visible { outline-offset: -3px; outline-color: #ffd485; }
+.code-panel pre > code {
+  display: block; min-width: max-content;
+  font-size: inherit; line-height: inherit; font-family: inherit; letter-spacing: inherit;
+  white-space: normal;
+}
+.code-line {
+  display: block; position: relative; width: 100%; padding: 0 17px 0 60px;
+  white-space: pre; min-height: 1lh;
+}
+.code-line::before {
+  content: attr(data-line); position: absolute; left: 13px; top: 0; width: 22px;
+  text-align: right; font-size: .86em; color: #96a59e; line-height: 1.68;
+  user-select: none;
+}
+.focus-line { background: var(--lit); box-shadow: inset 3px 0 #7ddca0; }
+.focus-line::before { color: #b9d1bc; }
+.syn-keyword { color: #d1b5ff; }
+.syn-fn { color: #8ae2b0; }
+.syn-number { color: #ffb87d; }
+.syn-param { color: #a0deff; }
+.syn-string { color: #ffdf9c; }
+.syn-comment { color: #acbdb5; }
+.code-line mark {
+  color: #1c3122; background: #f6dc90; border-radius: 3px; box-shadow: 0 0 0 2px #f6dc90;
+}
+.code-line mark * { color: inherit; }
+.compact pre { padding: 18px 0; font-size: .92rem; line-height: 1.72; }
+.compact .code-line { padding-left: 49px; }
+.compact .code-line::before { left: 7px; line-height: 2; }

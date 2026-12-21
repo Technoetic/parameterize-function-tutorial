@@ -1,0 +1,42 @@
+@media print {
+  @page { size: A4; margin: 12mm 13mm; }
+  :root, [data-theme] {
+    color-scheme: light;
+    --paper: white; --panel: white; --ink: black;
+    --green: #185138; --secondary: #333; --muted: #555;
+    --line: #aaa; --soft: white; --code: white;
+  }
+  *, *::before, *::after { transition: none !important; animation: none !important; box-shadow: none !important; }
+  body { font-size: 11pt; }
+  .site-bar, .actions, .copy, .toast, .small-btn, .foot, #notices, .duration { display: none !important; }
+  .wrap { width: 100%; padding: 0; }
+  .studio, .exercise, .summary { border: 0; background: white; overflow: visible; padding: 0; }
+  .summary { display: block; }
+  .summary details { display: none; }
+  .summary .print-check { display: block; break-inside: avoid; }
+  .summary .print-check pre {
+    margin-top: 8px; padding: 10px; border: 1px solid var(--line); border-radius: 8px;
+    font: 9pt/1.38 var(--mono); white-space: pre-wrap; overflow-wrap: anywhere;
+  }
+  .intro { margin: 0 0 13px; }
+  .intro h1 { font-size: 20pt; }
+  .intro p { margin-top: 5px; font-size: 10pt; }
+  .summary .takeaways, .summary .source { padding-top: 13px; }
+  .summary .code-panel { margin-top: 9px; }
+  .summary .sources { margin-top: 7px; gap: 4px; }
+  .summary .sources .icon { display: none; }
+  .summary > * { margin-top: 16px; }
+  .pair, .takeaways { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .pair section, .summary details, .summary li, .source { break-inside: avoid; }
+  .summary h2 { font-size: 14pt; }
+  .summary section p:not(.vocab), .summary li, .summary .vocab, .summary details p { font-size: 9.8pt; line-height: 1.37; }
+  .code-panel { break-inside: avoid; overflow: visible; background: white; border-radius: 7px; }
+  .code-header { display: none; }
+  .code-panel pre, .code-panel:not(.compact) pre { font-size: 9pt; overflow: visible; padding: 8px; }
+  .code-panel pre > code { min-width: 0; }
+  .code-line { white-space: pre-wrap; overflow-wrap: anywhere; background: white; padding: 0 !important; }
+  .code-line, .code-line * { color: black !important; }
+  .code-line::before { display: none; }
+  .summary .sources a { font: 9pt/1.35 var(--sans); display: block; text-decoration: none; }
+  .sources a::after { content: ' (' attr(href) ')'; }
+}

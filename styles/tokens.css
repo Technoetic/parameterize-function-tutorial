@@ -1,0 +1,73 @@
+@font-face {
+  font-family: "Cafe Text";
+  src: url("../../static/cafe.__FONT__.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("../../static/mono.__MONO__.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 800;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+  --paper: #f9f8f3;
+  --panel: #fffefa;
+  --header: #fffefa;
+  --input: #fff;
+  --wash: #f6f5ed;
+  --ink: #212c28;
+  --secondary: #545f5a;
+  --muted: #69736d;
+  --line: #dfdfd5;
+  --rule: #cecec3;
+  --green: #176348;
+  --primary: #176448;
+  --primary-hover: #104d37;
+  --soft: #e7f2e9;
+  --current: #186649;
+  --accent: #a85820;
+  --orange-bg: #fff3df;
+  --orange-line: #edb27a;
+  --focus: #c75513;
+  --shadow: 0 4px 14px #253d2908, 0 1px 3px #202c1c04;
+  --mono: 'JetBrains Mono', 'D2Coding', Consolas, monospace;
+  --sans: 'Cafe Text', Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+  --width: 1104px;
+  --radius: 22px;
+  --code: #202b29;
+  --code-border: #37433f;
+  --lit: #2d443b;
+  --trans: 155ms;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #151e1b;
+  --panel: #202c28;
+  --header: #192420;
+  --input: #25362e;
+  --wash: #293a32;
+  --ink: #eff7ee;
+  --secondary: #c0d1c8;
+  --muted: #abc1b5;
+  --line: #384c43;
+  --rule: #4a6559;
+  --green: #90e4b6;
+  --primary: #18714d;
+  --primary-hover: #1b8258;
+  --soft: #224335;
+  --current: #6ac797;
+  --accent: #ffc691;
+  --orange-bg: #443323;
+  --orange-line: #91603b;
+  --focus: #ffb373;
+  --shadow: 0 3px 12px #0a110e2b;
+  --code: #131e1a;
+  --code-border: #32453e;
+  --lit: #203d31;
+}

@@ -1,0 +1,186 @@
+@media (min-width: 961px) and (max-height: 815px) {
+  .site-inner { min-height: 65px; }
+  main { padding-top: 20px; }
+  h1 { font-size: 2.53rem; }
+  .intro { margin-bottom: 18px; }
+  .intro p { margin-top: 5px; }
+  .steps { padding-bottom: 19px; }
+  .workspace { padding-block: 22px; }
+  .orders { padding-block: 20px 24px; gap: 15px; }
+  .order { min-height: 55px; }
+  .workspace .code-panel { margin-top: 15px; }
+  .code-panel:not(.compact) pre { padding-block: 10px; font-size: .91rem; line-height: 1.38; }
+  .actions { padding-top: 16px; }
+  .foot { margin-top: 14px; }
+}
+@media (min-width: 961px) and (max-height: 748px) {
+  .site-inner { min-height: 58px; }
+  main { padding-top: 16px; }
+  .intro { margin-bottom: 12px; }
+  h1 { font-size: 2.35rem; }
+  .steps { padding-bottom: 12px; }
+  .workspace { padding-block: 18px; }
+  .orders { padding-block: 16px; gap: 13px; }
+  .workspace .code-header { height: 38px; }
+}
+@media (max-width: 1100px) {
+  .wrap { width: calc(100% - 68px); }
+  .studio { grid-template-columns: minmax(0,.93fr) minmax(0,1.07fr); }
+  .workspace { padding-inline: 27px; }
+  .orders { padding-inline: 25px; }
+  .order { min-height: 56px; gap: 8px; }
+  .selection { gap: 10px; }
+  .intro h1 span { font-size: 1.04rem; }
+  .exercise, .summary { padding: 28px; }
+  .exercise-body, .takeaways { gap: 28px; }
+  .choice code { font-size: .85rem; }
+}
+@media (max-width: 960px) {
+  .wrap { width: calc(100% - 48px); }
+  .site-inner { min-height: 68px; }
+  .nav { gap: 18px; }
+  .nav a { font-size: .96rem; gap: 6px; padding-inline: 4px; }
+  .brand { font-size: 1.18rem; gap: 8px; }
+  .brand img { width: 32px; }
+  .studio { grid-template-columns: minmax(0,.90fr) minmax(0,1.1fr); }
+  .intro { margin-bottom: 22px; }
+  .intro p { font-size: 1.02rem; }
+  .steps { padding-bottom: 19px; }
+  .steps li:not(:last-child)::after { margin-inline: 12px; }
+  .steps a { font-size: .94rem; gap: 7px; }
+  .steps .step-no { min-width: 28px; height: 28px; font-size: .81rem; }
+  .workspace { padding: 24px 22px; }
+  .machine { justify-content: center; }
+  .orders { padding: 18px; }
+  .selection { gap: 7px; }
+  .order { font-size: .99rem; flex-direction: column; gap: 6px; padding: 10px 3px; }
+  .order-head h2 { font-size: 1.025rem; }
+  .result strong { font-size: 1.48rem; }
+  .result { gap: 6px; font-size: .875rem; }
+  .lead { font-size: .99rem; }
+  .lesson-title { font-size: 1.45rem; }
+  .code-panel pre { font-size: .88rem; }
+  .code-line { padding-left: 46px; }
+  .code-line::before { left: 5px; }
+  .compact .code-line { padding-left: 38px; padding-right: 9px; }
+  .compact .code-line::before { left: 0; }
+  .compact pre { font-size: .815rem; }
+  .choice { font-size: .92rem; padding: 8px 3px; }
+  .choice code { font-size: .74rem; }
+  .choices { gap: 6px; }
+  .tests table { font-size: .86rem; }
+  .primary { padding-inline: 17px; gap: 10px; }
+  .exercise-body { grid-template-columns: minmax(0, 1fr); }
+  .quiz-status { display: none; }
+}
+@media (max-width: 780px) {
+  .wrap { width: min(100% - 38px, 625px); }
+  .site-inner {
+    grid-template-areas: 'brand tools' 'menu menu';
+    grid-template-columns: 1fr auto; grid-template-rows: 58px 46px;
+  }
+  .tools { grid-area: tools; }
+  .nav { grid-area: menu; gap: 0; justify-content: space-between; }
+  .nav a { justify-content: center; padding-inline: 9px; }
+  .nav a svg { width: 17px; }
+  .intro { gap: 6px; margin-bottom: 19px; }
+  .intro h1 { gap: 4px 14px; font-size: 2.05rem; }
+  .intro h1 span { font-size: .93rem; }
+  .intro p { font-size: .994rem; }
+  .intro .duration { display: none; }
+  main { padding-top: 25px; }
+  .studio, .pair, .takeaways { grid-template-columns: minmax(0, 1fr); }
+  .machine { border-right: none; border-bottom: 1px solid var(--line); }
+  .orders { padding: 19px 23px 24px; gap: 12px; }
+  .order { flex-direction: row; min-height: 50px; gap: 7px; }
+  .workspace { padding: 24px 23px; }
+  .lead { font-size: 1rem; }
+  .steps { padding-bottom: 18px; }
+  .steps a { flex-direction: column; gap: 6px; font-size: .85rem; }
+  .steps li:not(:last-child)::after { margin: 0 5px 26px; }
+  .steps li { flex: 1 !important; justify-content: center; position: relative; }
+  .steps li:not(:last-child)::after {
+    position: absolute; width: calc(100% - 43px); margin: 0;
+    inset: 14px auto auto calc(50% + 21.5px);
+  }
+  .studio:has(.workspace:not(.step-1)) .art,
+  main:has(.workspace:not(.step-1)) .intro p { display: none; }
+  .studio:has(.workspace:not(.step-1)) .orders { padding-block: 14px 16px; }
+  .code-panel pre > code { min-width: 0; }
+  .code-panel .code-line { white-space: pre-wrap; overflow-wrap: anywhere; }
+  .code-panel .code-line:empty { min-height: 1.25em; }
+  .steps ol { margin-inline: 0; }
+  .code-panel { margin-top: 16px; }
+  .code-header { height: 41px; padding-left: 14px; }
+  .code-panel pre { font-size: .93rem; }
+  .compact pre { font-size: .86rem; }
+  .choice code { font-size: .815rem; }
+  .exercise, .summary { padding: 23px; }
+  .exercise-head { padding-bottom: 20px; }
+  .exercise-body { padding-top: 20px; gap: 20px; }
+  .answer { padding: 14px; }
+  .intro:has(.small-btn) { flex-wrap: wrap; row-gap: 16px; }
+  .foot { font-size: .81rem; margin-top: 13px; }
+  .primary { min-height: 47px; padding-inline: 20px; }
+  .takeaways { gap: 20px; }
+  .summary .pair { gap: 23px; }
+  .summary > * + * { margin-top: 24px; }
+  .summary .takeaways, .summary details, .summary .source { padding-top: 22px; }
+}
+@media (max-width: 525px) {
+  :root { --radius: 17px; }
+  .wrap { width: calc(100% - 32px); }
+  .tools { gap: 5px; }
+  .intro h1 { display: block; font-size: 1.94rem; }
+  .intro h1 span { display: block; margin-top: 4px; font-size: .92rem; }
+  .intro p { line-height: 1.52; margin-top: 11px; font-size: .96rem; }
+  .nav a { font-size: .92rem; padding-inline: 6px; }
+  .steps a { font-size: .77rem; white-space: nowrap; letter-spacing: -.04em; }
+  .steps .step-no { min-width: 26px; height: 26px; font-size: .8rem; }
+  .steps li:not(:last-child)::after { top: 13px; }
+  .order-head h2 { font-size: 1.03rem; gap: 6px; }
+  .orders { padding: 17px 18px 19px; }
+  .order { min-height: 47px; font-size: .94rem; }
+  .beans svg { width: 16px; }
+  .workspace, .exercise, .summary { padding: 22px 18px; }
+  .lesson-title, .exercise-body h2 { font-size: 1.38rem; }
+  .lead { font-size: .97rem; }
+  .compact pre { font-size: .8rem; }
+  .code-panel:not(.compact) pre { font-size: .86rem; }
+  .code-panel pre { padding-block: 12px; }
+  .code-line { padding-left: 41px; }
+  .compact .code-line { padding-left: 35px; }
+  .choice code { font-size: clamp(.67rem, 3.08vw, .83rem); letter-spacing: -.06em; }
+  .move-order { font-size: .82rem; }
+  .test-result { margin-top: 13px; }
+  .tests table { font-size: .8rem; }
+  .tests td, .tests th { padding: 12px 2px; }
+  .tests .status-icon svg { width: 13px; }
+  .primary, .text-btn, .small-btn { font-size: .92rem; }
+  .primary { padding-inline: 16px; }
+  .small-btn { min-height: 42px; }
+  .exercise-head nav { gap: 6px; }
+  .q-no { width: 36px; height: 36px; }
+  .exercise-head b { font-size: 1rem; }
+  .answer, .summary section p:not(.vocab), .summary li { font-size: .96rem; }
+  .foot { font-size: .77rem; }
+  .summary .actions .primary { padding-inline: 11px; gap: 6px; }
+}
+@media (max-width: 365px) {
+  .wrap { width: calc(100% - 24px); }
+  .workspace, .orders, .summary, .exercise { padding-inline: 13px; }
+  .nav a { font-size: .85rem; gap: 4px; }
+  .steps a { font-size: .72rem; }
+  .choice { font-size: .83rem; }
+  .selection, .choices { gap: 5px; }
+  .order { font-size: .875rem; gap: 5px; }
+  .result strong { font-size: 1.3rem; }
+  .primary { padding-inline: 12px; gap: 5px; }
+  .text-btn { gap: 4px; }
+  .foot { font-size: .715rem; }
+  .tests table { font-size: .73rem; }
+  .tests thead th { font-size: .8rem; }
+  .summary .actions .primary { font-size: .84rem; }
+  .intro h1 { font-size: 1.82rem; }
+  .eyebrow { font-size: .8rem; }
+}

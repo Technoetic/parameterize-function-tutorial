@@ -1,0 +1,13 @@
+{
+  "name": "parameterize-function-tutorial",
+  "version": "1.0.0",
+  "description": "함수 매개변수화 · 샷 수로 배우는 인터랙티브 리팩터링",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/*.test.mjs",
+    "start": "node scripts/server.mjs"
+  }
+}
